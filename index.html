@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Laura Amelia Syafira - Statistics, Data Analytics, and Business Intelligence">
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Portfolio of Laura Amelia Syafira - Statistics, Data Analytics, and Business Intelligence"/>
+
   <title>Laura Amelia Syafira | Portfolio</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
 
   <style>
     :root {
@@ -24,7 +28,13 @@
       --font-main: 'Plus Jakarta Sans', sans-serif;
     }
 
-    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
     body {
       background: var(--bg-dark);
       color: var(--text-white);
@@ -32,382 +42,1221 @@
       line-height: 1.7;
       overflow-x: hidden;
     }
-    a { color: inherit; }
+
+    a {
+      color: inherit;
+    }
+
     nav {
-      position: fixed; top: 0; width: 100%; z-index: 1000;
-      background: rgba(11,19,43,.88); backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-color); padding: 1rem 5%;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(11,19,43,.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1rem 5%;
     }
+
     .nav-container {
-      max-width: 1200px; margin: auto; display: flex;
-      justify-content: space-between; align-items: center; gap: 1rem;
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
     }
+
     .logo {
-      font-weight: 800; font-size: 1.15rem; color: white;
-      text-decoration: none; display: flex; align-items: center; gap: .5rem;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: white;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: .5rem;
       white-space: nowrap;
     }
-    .logo i, .logo span { color: var(--primary-blue); }
-    .nav-links { display: flex; gap: 1.5rem; list-style: none; }
-    .nav-links a {
-      color: var(--text-muted); text-decoration: none;
-      font-size: .88rem; font-weight: 600; transition: color .25s;
+
+    .logo i,
+    .logo span {
+      color: var(--primary-blue);
     }
-    .nav-links a:hover { color: var(--accent-cyan); }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: .88rem;
+      font-weight: 600;
+      transition: color .25s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-cyan);
+    }
 
     .hero {
-      padding: 9rem 5% 5rem; max-width: 1200px; margin: auto;
-      display: grid; grid-template-columns: 1fr 320px; gap: 4rem; align-items: center;
+      padding: 9rem 5% 5rem;
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 4rem;
+      align-items: center;
       min-height: 590px;
     }
+
     .badge {
-      display: inline-flex; align-items: center; gap: .5rem;
-      background: rgba(58,134,255,.1); border: 1px solid rgba(58,134,255,.3);
-      color: var(--accent-cyan); padding: .4rem 1rem; border-radius: 50px;
-      font-size: .82rem; font-weight: 700; margin-bottom: 1.5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: rgba(58,134,255,.1);
+      border: 1px solid rgba(58,134,255,.3);
+      color: var(--accent-cyan);
+      padding: .4rem 1rem;
+      border-radius: 50px;
+      font-size: .82rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
     }
+
     .badge-dot {
-      width: 8px; height: 8px; background: var(--accent-cyan);
-      border-radius: 50%; box-shadow: 0 0 10px var(--accent-cyan);
+      width: 8px;
+      height: 8px;
+      background: var(--accent-cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--accent-cyan);
     }
-    .hero-title { font-size: clamp(2.25rem, 5vw, 3.25rem); font-weight: 800; line-height: 1.18; margin-bottom: 1rem; }
-    .hero-title span { color: var(--primary-blue); }
-    .hero-subtitle { color: var(--text-muted); font-size: 1.02rem; max-width: 690px; margin-bottom: 1.8rem; }
-    .btn-group { display: flex; gap: .85rem; flex-wrap: wrap; }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 5vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.18;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title span {
+      color: var(--primary-blue);
+    }
+
+    .hero-subtitle {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 690px;
+      margin-bottom: 1.8rem;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: .85rem;
+      flex-wrap: wrap;
+    }
+
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
-      padding: .78rem 1.25rem; border-radius: 8px; font-weight: 700;
-      text-decoration: none; transition: .25s; font-size: .9rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      padding: .78rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: .25s;
+      font-size: .9rem;
     }
-    .btn-primary { background: var(--primary-blue); color: white; box-shadow: 0 4px 20px rgba(58,134,255,.28); }
-    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 6px 25px rgba(58,134,255,.45); }
-    .btn-outline { border: 1px solid var(--border-color); color: white; background: transparent; }
-    .btn-outline:hover { border-color: var(--primary-blue); background: rgba(255,255,255,.05); }
+
+    .btn-primary {
+      background: var(--primary-blue);
+      color: white;
+      box-shadow: 0 4px 20px rgba(58,134,255,.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 25px rgba(58,134,255,.45);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border-color);
+      color: white;
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary-blue);
+      background: rgba(255,255,255,.05);
+    }
+
     .profile-card {
-      background: var(--bg-card); border: 1px solid var(--border-color);
-      border-radius: 16px; padding: 1.25rem; text-align: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.25rem;
+      text-align: center;
     }
+
     .profile-img-box {
-      width: 100%; height: 285px; border-radius: 12px; overflow: hidden;
-      margin-bottom: 1rem; background: #0f172a; display: grid; place-items: center;
-      color: var(--text-muted); border: 1px dashed rgba(255,255,255,.18);
+      width: 100%;
+      height: 285px;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 1rem;
+      background: #0f172a;
+      display: grid;
+      place-items: center;
+      color: var(--text-muted);
+      border: 1px dashed rgba(255,255,255,.18);
     }
-    .profile-img-box img { width: 100%; height: 100%; object-fit: cover; }
-    .profile-name { font-size: 1.12rem; font-weight: 800; }
-    .profile-role { color: var(--accent-cyan); font-size: .85rem; margin-top: .15rem; }
 
-    section { padding: 4.5rem 5%; max-width: 1200px; margin: auto; }
-    .section-header { margin-bottom: 2.25rem; }
+    .profile-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-name {
+      font-size: 1.12rem;
+      font-weight: 800;
+    }
+
+    .profile-role {
+      color: var(--accent-cyan);
+      font-size: .85rem;
+      margin-top: .15rem;
+    }
+
+    section {
+      padding: 4.5rem 5%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-header {
+      margin-bottom: 2.25rem;
+    }
+
     .eyebrow {
-      color: var(--accent-cyan); font: 600 .75rem 'JetBrains Mono', monospace;
-      letter-spacing: .12em; margin-bottom: .5rem;
+      color: var(--accent-cyan);
+      font: 600 .75rem 'JetBrains Mono', monospace;
+      letter-spacing: .12em;
+      margin-bottom: .5rem;
     }
-    .section-title { font-size: clamp(1.65rem, 3vw, 2rem); font-weight: 800; display: flex; align-items: center; gap: .75rem; }
-    .section-title i { color: var(--primary-blue); font-size: 1.45rem; }
-    .section-desc { color: var(--text-muted); margin-top: .55rem; max-width: 720px; font-size: .93rem; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.35rem; }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.5rem; }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3vw, 2rem);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+    }
+
+    .section-title i {
+      color: var(--primary-blue);
+      font-size: 1.45rem;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      margin-top: .55rem;
+      max-width: 720px;
+      font-size: .93rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 1.35rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 1.5rem;
+    }
+
     .card {
-      background: var(--bg-card); border: 1px solid var(--border-color);
-      border-radius: 12px; padding: 1.4rem; transition: .25s;
-      display: flex; flex-direction: column; min-height: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.4rem;
+      transition: .25s;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
     }
-    .card:hover { transform: translateY(-4px); border-color: var(--primary-blue); background: var(--bg-card-hover); }
-    .card-tags { display: flex; gap: .45rem; flex-wrap: wrap; margin-bottom: 1rem; }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary-blue);
+      background: var(--bg-card-hover);
+    }
+
+    .card-tags {
+      display: flex;
+      gap: .45rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
     .tag {
-      background: rgba(58,134,255,.14); color: #72aaff;
-      padding: .2rem .55rem; border-radius: 4px; font-size: .7rem; font-weight: 700;
+      background: rgba(58,134,255,.14);
+      color: #72aaff;
+      padding: .2rem .55rem;
+      border-radius: 4px;
+      font-size: .7rem;
+      font-weight: 700;
     }
-    .card-title { font-size: 1.08rem; font-weight: 800; line-height: 1.45; margin-bottom: .65rem; }
-    .card-desc { color: var(--text-muted); font-size: .86rem; margin-bottom: 1.25rem; flex-grow: 1; }
+
+    .card-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      line-height: 1.45;
+      margin-bottom: .65rem;
+    }
+
+    .card-desc {
+      color: var(--text-muted);
+      font-size: .86rem;
+      margin-bottom: 1.25rem;
+      flex-grow: 1;
+    }
+
     .card-footer {
-      display: flex; justify-content: space-between; align-items: center; gap: .8rem;
-      border-top: 1px solid var(--border-color); padding-top: .9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: .8rem;
+      border-top: 1px solid var(--border-color);
+      padding-top: .9rem;
     }
-    .tech-stack { display: flex; gap: .75rem; color: var(--text-muted); font-size: 1.05rem; }
-    .link-btn { color: var(--primary-blue); text-decoration: none; font-weight: 700; font-size: .82rem; white-space: nowrap; }
-    .link-btn:hover { color: var(--accent-cyan); }
 
-    .timeline { position: relative; border-left: 2px solid var(--border-color); padding-left: 1.7rem; margin-left: .5rem; }
-    .timeline-item { position: relative; margin-bottom: 2rem; }
-    .timeline-item:last-child { margin-bottom: 0; }
+    .tech-stack {
+      display: flex;
+      gap: .75rem;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .link-btn {
+      color: var(--primary-blue);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: .82rem;
+    }
+
+    .link-btn:hover {
+      color: var(--accent-cyan);
+    }
+
+    .timeline {
+      position: relative;
+      border-left: 2px solid var(--border-color);
+      padding-left: 1.7rem;
+      margin-left: .5rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2rem;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
     .timeline-dot {
-      position: absolute; left: calc(-1.7rem - 6px); top: 6px; width: 10px; height: 10px;
-      border-radius: 50%; background: var(--primary-blue); box-shadow: 0 0 10px var(--primary-blue);
+      position: absolute;
+      left: calc(-1.7rem - 6px);
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--primary-blue);
+      box-shadow: 0 0 10px var(--primary-blue);
     }
-    .timeline-date { color: var(--accent-cyan); font: 600 .78rem 'JetBrains Mono', monospace; margin-bottom: .3rem; }
-    .timeline-title { font-size: 1.02rem; font-weight: 800; }
-    .timeline-org { color: var(--text-muted); font-size: .88rem; margin-bottom: .45rem; }
-    .timeline-item p { color: var(--text-muted); font-size: .85rem; }
 
-    .skill-list { display: flex; flex-wrap: wrap; gap: .65rem; }
+    .timeline-date {
+      color: var(--accent-cyan);
+      font: 600 .78rem 'JetBrains Mono', monospace;
+      margin-bottom: .3rem;
+    }
+
+    .timeline-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+    }
+
+    .timeline-org {
+      color: var(--text-muted);
+      font-size: .88rem;
+      margin-bottom: .45rem;
+    }
+
+    .timeline-item p {
+      color: var(--text-muted);
+      font-size: .85rem;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .65rem;
+    }
+
     .skill {
-      display: inline-flex; align-items: center; gap: .5rem;
-      background: var(--bg-card); border: 1px solid var(--border-color);
-      padding: .65rem .85rem; border-radius: 8px; color: #dbeafe; font-size: .84rem; font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: .65rem .85rem;
+      border-radius: 8px;
+      color: #dbeafe;
+      font-size: .84rem;
+      font-weight: 600;
     }
-    .skill i { color: var(--primary-blue); }
+
+    .skill i {
+      color: var(--primary-blue);
+    }
+
     .education-card {
-      background: var(--bg-card); border: 1px solid var(--border-color);
-      border-radius: 12px; padding: 1.5rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.5rem;
     }
-    .education-card .school { font-size: 1.15rem; font-weight: 800; }
-    .education-card .degree { color: var(--accent-cyan); font-size: .9rem; margin: .2rem 0 .8rem; }
-    .education-card p { color: var(--text-muted); font-size: .88rem; }
+
+    .education-card .school {
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .education-card .degree {
+      color: var(--accent-cyan);
+      font-size: .9rem;
+      margin: .2rem 0 .8rem;
+    }
+
+    .education-card p {
+      color: var(--text-muted);
+      font-size: .88rem;
+    }
+
     .gpa {
-      display: inline-block; margin-top: 1rem; padding: .35rem .7rem;
-      background: rgba(58,134,255,.13); color: #8dbaff; border-radius: 6px;
-      font-size: .82rem; font-weight: 800;
+      display: inline-block;
+      margin-top: 1rem;
+      padding: .35rem .7rem;
+      background: rgba(58,134,255,.13);
+      color: #8dbaff;
+      border-radius: 6px;
+      font-size: .82rem;
+      font-weight: 800;
     }
+
     .contact-panel {
-      background: var(--bg-card); border: 1px solid var(--border-color);
-      border-radius: 16px; padding: 2rem; text-align: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 2rem;
+      text-align: center;
     }
-    .contact-panel p { color: var(--text-muted); max-width: 650px; margin: .7rem auto 1.5rem; }
-    .contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: .8rem; }
+
+    .contact-panel p {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: .7rem auto 1.5rem;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: .8rem;
+    }
+
     footer {
-      border-top: 1px solid var(--border-color); padding: 2rem 5%;
-      text-align: center; color: var(--text-muted); font-size: .82rem;
+      border-top: 1px solid var(--border-color);
+      padding: 2rem 5%;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: .82rem;
     }
 
     @media (max-width: 950px) {
-      .nav-links { gap: .8rem; }
-      .nav-links a { font-size: .78rem; }
-      .hero { grid-template-columns: 1fr 270px; gap: 2rem; }
-      .grid-3 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .nav-links {
+        gap: .8rem;
+      }
+
+      .nav-links a {
+        font-size: .78rem;
+      }
+
+      .hero {
+        grid-template-columns: 1fr 270px;
+        gap: 2rem;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+      }
     }
+
     @media (max-width: 720px) {
-      nav { padding: .9rem 5%; }
-      .nav-container { align-items: flex-start; flex-direction: column; }
-      .nav-links { width: 100%; overflow-x: auto; padding-bottom: .15rem; gap: 1.1rem; }
-      .nav-links a { white-space: nowrap; }
-      .hero { grid-template-columns: 1fr; padding-top: 9rem; gap: 2rem; }
-      .profile-card { max-width: 310px; margin: auto; }
-      .grid-3, .grid-2 { grid-template-columns: 1fr; }
-      section { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+      nav {
+        padding: .9rem 5%;
+      }
+
+      .nav-container {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: .15rem;
+        gap: 1.1rem;
+      }
+
+      .nav-links a {
+        white-space: nowrap;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 9rem;
+        gap: 2rem;
+      }
+
+      .profile-card {
+        max-width: 310px;
+        margin: auto;
+      }
+
+      .grid-3,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+      }
     }
   </style>
 </head>
 
 <body>
+
+  <!-- NAVIGATION -->
+
   <nav>
     <div class="nav-container">
-      <a href="#" class="logo"><i class="fa-solid fa-chart-line"></i> Laura<span>Amelia</span></a>
+
+      <a class="logo" href="#">
+        <i class="fa-solid fa-chart-line"></i>
+        Laura<span>Amelia</span>
+      </a>
+
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
+        <li><a href="#courses">Courses</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+
     </div>
   </nav>
 
+  <!-- ABOUT -->
+
   <header class="hero" id="about">
+
     <div>
-      <div class="badge"><span class="badge-dot"></span> Open to Opportunities</div>
-      <h1 class="hero-title">Laura Amelia <span>Syafira</span></h1>
+
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Open to Opportunities
+      </div>
+
+      <h1 class="hero-title">
+        Laura Amelia <span>Syafira</span>
+      </h1>
+
       <p class="hero-subtitle">
-        Statistics graduate from Brawijaya University with experience in data analysis,
-        statistical research, and performance monitoring. Skilled in data processing,
-        data validation, dashboard development, and statistical methods to transform
-        complex datasets into meaningful insights for data-driven decision-making.
+        Statistics graduate from Brawijaya University with hands-on
+        experience in data analytics, business intelligence, and process
+        automation. Experienced in transforming large-scale datasets into
+        actionable insights, developing interactive dashboards, and
+        automating reporting workflows using SQL, Google BigQuery,
+        Google Apps Script, and data visualization tools.
       </p>
+
       <div class="btn-group">
-        <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-diagram-project"></i> View Projects</a>
-        <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+
+        <a class="btn btn-primary" href="#projects">
+          <i class="fa-solid fa-diagram-project"></i>
+          View Projects
+        </a>
+
+        <a class="btn btn-outline"
+           href="https://github.com/"
+           rel="noopener"
+           target="_blank">
+          <i class="fa-brands fa-github"></i>
+          GitHub
+        </a>
+
+        <a class="btn btn-outline"
+           href="https://www.linkedin.com/in/laura-amelia-syafira"
+           rel="noopener"
+           target="_blank">
+          <i class="fa-brands fa-linkedin"></i>
+          LinkedIn
+        </a>
+
       </div>
     </div>
+
     <div class="profile-card">
+
       <div class="profile-img-box">
-        <!-- Replace profile.png with your profile photo. -->
-        <img src="profile.png" alt="Laura Amelia Syafira profile photo"
-             onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=&quot;fa-solid fa-user fa-5x&quot;></i><span style=&quot;display:block;margin-top:12px&quot;>Add your photo: profile.png</span>';">
+
+        <!-- Replace profile.png with your profile photo -->
+
+        <img
+          src="profile.png"
+          alt="Laura Amelia Syafira profile photo"
+          onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=&quot;fa-solid fa-user fa-5x&quot;></i><span>Add your photo: profile.png</span>';"
+        />
+
       </div>
-      <div class="profile-name">Laura Amelia Syafira</div>
-      <div class="profile-role">Statistics Graduate | Data Analytics | Business Intelligence</div>
+
+      <div class="profile-name">
+        Laura Amelia Syafira
+      </div>
+
+      <div class="profile-role">
+        Statistics Graduate | Data Analytics | Business Intelligence
+      </div>
+
     </div>
+
   </header>
 
+  <!-- FEATURED PROJECTS -->
+
   <section id="projects">
+
     <div class="section-header">
+
       <div class="eyebrow">SELECTED WORK</div>
-      <h2 class="section-title"><i class="fa-solid fa-code"></i> Featured Projects</h2>
-      <p class="section-desc">Selected projects showcasing experience in data processing, statistical analysis, and dashboard development.</p>
+
+      <h2 class="section-title">
+        <i class="fa-solid fa-code"></i>
+        Featured Projects
+      </h2>
+
+      <p class="section-desc">
+        Selected projects in organizational performance monitoring,
+        employment complaint analytics, and business intelligence.
+      </p>
+
     </div>
 
     <div class="grid-3">
-      <article class="card">
-        <div class="card-tags"><span class="tag">Dashboard</span><span class="tag">Google Sheets</span><span class="tag">Apps Script</span></div>
-        <h3 class="card-title">Dashboard Monitoring & Pengaduan Ketenagakerjaan — Kemnaker</h3>
-        <p class="card-desc">
-          Processed and integrated data from multiple sources to support organizational performance
-          monitoring and employment complaint dashboards. Responsibilities included data validation,
-          transformation, standardization, consolidation, and the preparation of monitoring indicators.
-        </p>
-        <div class="card-footer">
-          <div class="tech-stack"><i class="fa-brands fa-google" title="Google Workspace"></i><i class="fa-solid fa-table" title="Spreadsheet"></i><i class="fa-solid fa-chart-column" title="Dashboard"></i></div>
-          <span class="link-btn">Project Internship</span>
-        </div>
-      </article>
+
+      <!-- PROJECT 1: KEMNAKER KPI DASHBOARD -->
 
       <article class="card">
-        <div class="card-tags"><span class="tag">Business Intelligence</span><span class="tag">SQL</span><span class="tag">Looker Studio</span></div>
-        <h3 class="card-title">Business Performance Dashboard — Kimia Farma</h3>
+
+        <div class="card-tags">
+          <span class="tag">KPI Reporting</span>
+          <span class="tag">Google Sheets</span>
+          <span class="tag">Apps Script</span>
+        </div>
+
+        <h3 class="card-title">
+          Organizational Performance Monitoring Dashboard — Kemnaker RI
+        </h3>
+
         <p class="card-desc">
-          Combined, sorted, and summarized company data using Google BigQuery for analytical reporting.
-          Connected BigQuery to Google Looker Studio to build an interactive dashboard analyzing
-          Kimia Farma’s business performance over a four-year period.
+          Processed and validated tens of thousands of organizational
+          performance records. Designed automated data-matching and
+          reporting workflows using Google Sheets and Apps Script,
+          and developed interactive KPI dashboards to support
+          performance monitoring and evaluation.
         </p>
+
         <div class="card-footer">
-          <div class="tech-stack"><i class="fa-solid fa-database" title="BigQuery"></i><i class="fa-solid fa-chart-pie" title="Looker Studio"></i></div>
+          <span class="link-btn">August – October 2026</span>
+        </div>
+
+      </article>
+
+      <!-- PROJECT 2: EMPLOYMENT COMPLAINT DASHBOARD -->
+
+      <article class="card">
+
+        <div class="card-tags">
+          <span class="tag">Data Integration</span>
+          <span class="tag">Google Sheets</span>
+          <span class="tag">Dashboard</span>
+        </div>
+
+        <h3 class="card-title">
+          Employment Norms Complaint Monitoring Dashboard — Kemnaker RI
+        </h3>
+
+        <p class="card-desc">
+          Integrated and standardized complaint data from multiple
+          reporting channels into a centralized dataset. Automated
+          data processing, classification, and validation using
+          Google Sheets, and developed an interactive dashboard to
+          monitor complaint trends, company information, and case
+          resolution progress.
+        </p>
+
+        <div class="card-footer">
+          <span class="link-btn">September 2026 – Present</span>
+        </div>
+
+      </article>
+
+      <!-- PROJECT 3: KIMIA FARMA -->
+
+      <article class="card">
+
+        <div class="card-tags">
+          <span class="tag">Business Intelligence</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Looker Studio</span>
+        </div>
+
+        <h3 class="card-title">
+          Data Engineering Project — Kimia Farma
+        </h3>
+
+        <p class="card-desc">
+          Queried, integrated, and aggregated pharmaceutical business
+          datasets using Google BigQuery. Connected BigQuery to
+          Looker Studio to develop an interactive dashboard monitoring
+          four years of business performance and support data-driven
+          evaluation.
+        </p>
+
+        <div class="card-footer">
+
+          <div class="tech-stack">
+            <i class="fa-solid fa-database" title="BigQuery"></i>
+            <i class="fa-solid fa-chart-pie" title="Looker Studio"></i>
+          </div>
+
           <span class="link-btn">Virtual Internship</span>
+
         </div>
+
       </article>
 
+      <!-- PROJECT 4: UNDERGRADUATE THESIS -->
+
       <article class="card">
-        <div class="card-tags"><span class="tag">Treatment Effect Estimation</span><span class="tag">Statistics</span><span class="tag">R</span></div>
-        <h3 class="card-title">Treatment Effect Estimation in Non-Small Cell Lung Cancer (NSCLC)</h3>
-        <p class="card-desc">
-          Evaluated treatment effects on patient outcomes using observational clinical data.
-          Applied Propensity Score Matching (PSM) to address confounding factors, and implemented
-          Bootstrap, Double Bootstrap, and Bias-Corrected and Accelerated (BCa) methods using R/RStudio.
-        </p>
-        <div class="card-footer">
-          <div class="tech-stack"><i class="fa-brands fa-r-project" title="R"></i><i class="fa-solid fa-chart-line" title="Statistical Analysis"></i></div>
-          <span class="link-btn">Undergraduate Thesis</span>
+
+        <div class="card-tags">
+          <span class="tag">Treatment Effect Estimation</span>
+          <span class="tag">Statistics</span>
+          <span class="tag">R</span>
         </div>
+
+        <h3 class="card-title">
+          Treatment Effect Estimation in Non-Small Cell Lung Cancer (NSCLC)
+        </h3>
+
+        <p class="card-desc">
+          Evaluated treatment effects on patient outcomes using
+          observational clinical data. Applied Propensity Score
+          Matching (PSM) to address confounding factors, and
+          implemented Bootstrap, Double Bootstrap, and
+          Bias-Corrected and Accelerated (BCa) methods using R/RStudio.
+        </p>
+
+        <div class="card-footer">
+
+          <div class="tech-stack">
+            <i class="fa-brands fa-r-project" title="R"></i>
+            <i class="fa-solid fa-chart-line" title="Statistical Analysis"></i>
+          </div>
+
+          <span class="link-btn">Undergraduate Thesis</span>
+
+        </div>
+
       </article>
+
     </div>
+
   </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
 
   <section id="experience">
+
     <div class="grid-2">
+
       <div>
+
         <div class="section-header">
+
           <div class="eyebrow">PROFESSIONAL JOURNEY</div>
-          <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Experience</h2>
+
+          <h2 class="section-title">
+            <i class="fa-solid fa-briefcase"></i>
+            Experience
+          </h2>
+
         </div>
+
         <div class="timeline">
+
+          <!-- KEMNAKER -->
+
           <div class="timeline-item">
+
             <div class="timeline-dot"></div>
-            <div class="timeline-date">AUGUST 2026 – PRESENT</div>
-            <div class="timeline-title">Statistician Intern</div>
-            <div class="timeline-org">Ministry of Manpower of the Republic of Indonesia</div>
+
+            <div class="timeline-date">
+              AUGUST 2026 – PRESENT
+            </div>
+
+            <div class="timeline-title">
+              Statistician Intern
+            </div>
+
+            <div class="timeline-org">
+              Kemnaker RI | Directorate of Employment Norms Inspection
+            </div>
+
             <p>
-              Processed, validated, and consolidated tens of thousands of records from multiple sources.
-              Developed two interactive dashboards for organizational performance and complaint
-              monitoring, and automated data integration, transformation, aggregation, and reporting
-              workflows using Google Sheets and Google Apps Script.
+              Processed, validated, and consolidated tens of thousands
+              of organizational performance records. Developed
+              interactive KPI dashboards for performance monitoring
+              and evaluation across organizational units. Automated
+              data integration, validation, calculations, and reporting
+              using Google Apps Script. Collaborated with cross-functional
+              teams to refine dashboard requirements and validate
+              performance indicators.
             </p>
+
           </div>
+
+          <!-- RESEARCH ASSISTANT -->
+
           <div class="timeline-item">
+
             <div class="timeline-dot"></div>
-            <div class="timeline-date">JANUARY – FEBRUARY 2025</div>
-            <div class="timeline-title">Virtual Internship — Data Analytics Project</div>
-            <div class="timeline-org">Kimia Farma</div>
+
+            <div class="timeline-date">
+              AUGUST – DECEMBER 2025
+            </div>
+
+            <div class="timeline-title">
+              Research Assistant — Internship
+            </div>
+
+            <div class="timeline-org">
+              Brawijaya University
+            </div>
+
             <p>
-              Prepared and analyzed data using SQL in BigQuery, then presented business performance
-              insights through an interactive Looker Studio dashboard.
+              Collected and processed over 300 data points to support
+              faculty-led research. Contributed as first author to a
+              scientific paper accepted at IEICES, organized by
+              Kyushu University, Japan, and coordinated research
+              activities and communicated findings with faculty
+              researchers.
             </p>
+
           </div>
+
+          <!-- BPS -->
+
           <div class="timeline-item">
+
             <div class="timeline-dot"></div>
-            <div class="timeline-date">AUGUST – DECEMBER 2025</div>
-            <div class="timeline-title">Research Assistant — Internship</div>
-            <div class="timeline-org">Brawijaya University</div>
+
+            <div class="timeline-date">
+              JULY – AUGUST 2025
+            </div>
+
+            <div class="timeline-title">
+              Staff Production Team — Internship
+            </div>
+
+            <div class="timeline-org">
+              BPS-Statistics of Malang Municipality
+            </div>
+
             <p>
-              Assisted faculty researchers in collecting and processing more than 300 data points
-              over 14 days, supported statistical analysis and research coordination, and co-authored
-              a paper on treatment effect estimation in NSCLC accepted for poster presentation at IEICES 2026.
+              Contributed to the compilation of Statistik Hortikultura
+              Kota Malang 2024, prepared data summaries for the
+              Kelurahan Cantik 2025 program, and compiled production
+              statistics activity reports.
             </p>
+
           </div>
+
+          <!-- LABORATORY ASSISTANT -->
+
           <div class="timeline-item">
+
             <div class="timeline-dot"></div>
-            <div class="timeline-date">JULY – AUGUST 2025</div>
-            <div class="timeline-title">Production Team Intern</div>
-            <div class="timeline-org">BPS-Statistics of Malang Municipality</div>
+
+            <div class="timeline-date">
+              FEBRUARY – JUNE 2025
+            </div>
+
+            <div class="timeline-title">
+              Database Laboratory Assistant
+            </div>
+
+            <div class="timeline-org">
+              Department of Statistics, Brawijaya University
+            </div>
+
             <p>
-              Analyzed horticultural statistics, contributed to Statistik Hortikultura Kota Malang 2024,
-              prepared data summaries for the Kelurahan Cantik 2025 program across 55+ urban villages,
-              and supported statistical publications and activity reports.
+              Mentored over 40 students in computer lab sessions,
+              designed two projects and two assessments, and taught
+              MySQL and R.
             </p>
+
           </div>
+
+          <!-- KIMIA FARMA -->
+
           <div class="timeline-item">
+
             <div class="timeline-dot"></div>
-            <div class="timeline-date">FEBRUARY – JUNE 2025</div>
-            <div class="timeline-title">Database Laboratory Assistant</div>
-            <div class="timeline-org">Department of Statistics, Brawijaya University</div>
+
+            <div class="timeline-date">
+              JANUARY – FEBRUARY 2025
+            </div>
+
+            <div class="timeline-title">
+              Data Engineer — Virtual Internship
+            </div>
+
+            <div class="timeline-org">
+              Kimia Farma
+            </div>
+
             <p>
-              Guided 40+ students in database laboratory sessions, prepared projects and assessments,
-              and supported practical learning involving MySQL and R.
+              Queried, integrated, and aggregated pharmaceutical
+              business datasets using Google BigQuery. Integrated
+              BigQuery with Looker Studio to develop an interactive
+              dashboard for monitoring four years of business
+              performance and translating business data into
+              visual insights.
             </p>
+
           </div>
+
         </div>
+
       </div>
+
+      <!-- EDUCATION -->
 
       <div id="education">
+
         <div class="section-header">
+
           <div class="eyebrow">ACADEMIC BACKGROUND</div>
-          <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+
+          <h2 class="section-title">
+            <i class="fa-solid fa-graduation-cap"></i>
+            Education
+          </h2>
+
         </div>
+
         <div class="education-card">
-          <div class="school">Universitas Brawijaya</div>
-          <div class="degree">Bachelor of Statistics | 2022 – 2026</div>
+
+          <div class="school">
+            Universitas Brawijaya
+          </div>
+
+          <div class="degree">
+            Bachelor of Statistics | 2022 – 2026
+          </div>
+
           <p>
-            Coursework included Statistical Computing, Regression Analysis, Forecasting, Data Mining,
-            Database Management, and Big Data Analysis.
+            Relevant courses: Multivariate Analysis, Data Mining,
+            Big Data Analysis, Statistical Computing, Introduction
+            to Regression Analysis, and Forecasting Methods.
           </p>
-          <span class="gpa">GPA 3.55 / 4.00</span>
+
+          <span class="gpa">
+            GPA 3.55 / 4.00
+          </span>
+
         </div>
+
       </div>
+
     </div>
+
   </section>
+
+  <!-- COURSES -->
+
+  <section id="courses">
+
+    <div class="section-header">
+
+      <div class="eyebrow">CONTINUOUS LEARNING</div>
+
+      <h2 class="section-title">
+        <i class="fa-solid fa-certificate"></i>
+        Courses
+      </h2>
+
+    </div>
+
+    <div class="grid-3">
+
+      <!-- IBM -->
+
+      <article class="card">
+
+        <div class="card-tags">
+          <span class="tag">IBM</span>
+          <span class="tag">July 2024</span>
+        </div>
+
+        <h3 class="card-title">
+          Python Basics for Data Science
+        </h3>
+
+        <p class="card-desc">
+          Python fundamentals, API concepts, REST APIs using
+          HTTP requests, and data manipulation with Pandas.
+        </p>
+
+      </article>
+
+      <!-- STANFORD -->
+
+      <article class="card">
+
+        <div class="card-tags">
+          <span class="tag">Stanford Online</span>
+          <span class="tag">July 2024</span>
+        </div>
+
+        <h3 class="card-title">
+          Statistical Learning
+        </h3>
+
+        <p class="card-desc">
+          Statistical concepts implemented in RStudio, machine
+          learning algorithms, deep learning, and unsupervised
+          learning.
+        </p>
+
+      </article>
+
+      <!-- REVOU -->
+
+      <article class="card">
+
+        <div class="card-tags">
+          <span class="tag">RevoU</span>
+          <span class="tag">January 2025</span>
+        </div>
+
+        <h3 class="card-title">
+          Intro to Data Analytics
+        </h3>
+
+        <p class="card-desc">
+          Data analyst responsibilities, visualization with
+          Tableau Public, Google BigQuery, and statistical
+          methods for business decisions.
+        </p>
+
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
 
   <section id="skills">
+
     <div class="section-header">
+
       <div class="eyebrow">TOOLS & CAPABILITIES</div>
-      <h2 class="section-title"><i class="fa-solid fa-laptop-code"></i> Skills & Tools</h2>
-      <p class="section-desc">Tools and capabilities used for data processing, analysis, visualization, and reporting.</p>
+
+      <h2 class="section-title">
+        <i class="fa-solid fa-laptop-code"></i>
+        Skills & Tools
+      </h2>
+
+      <p class="section-desc">
+        Tools and capabilities used for data processing,
+        analysis, visualization, and reporting.
+      </p>
+
     </div>
+
     <div class="skill-list">
-      <span class="skill"><i class="fa-solid fa-file-excel"></i> Microsoft Excel</span>
-      <span class="skill"><i class="fa-brands fa-google"></i> Google Sheets</span>
-      <span class="skill"><i class="fa-solid fa-code"></i> Google Apps Script</span>
-      <span class="skill"><i class="fa-solid fa-database"></i> SQL / BigQuery</span>
-      <span class="skill"><i class="fa-solid fa-chart-column"></i> Looker Studio</span>
-      <span class="skill"><i class="fa-brands fa-r-project"></i> R / RStudio</span>
-      <span class="skill"><i class="fa-brands fa-python"></i> Python</span>
-      <span class="skill"><i class="fa-solid fa-chart-pie"></i> Tableau Public</span>
-      <span class="skill"><i class="fa-solid fa-square-poll-vertical"></i> SPSS</span>
-      <span class="skill"><i class="fa-solid fa-calculator"></i> Minitab</span>
-      <span class="skill"><i class="fa-solid fa-chart-line"></i> Data Analysis</span>
-      <span class="skill"><i class="fa-solid fa-table"></i> Data Cleaning & Validation</span>
-      <span class="skill"><i class="fa-solid fa-chart-area"></i> Dashboard & Reporting</span>
+
+      <span class="skill">
+        <i class="fa-solid fa-file-excel"></i>
+        Microsoft Excel
+      </span>
+
+      <span class="skill">
+        <i class="fa-brands fa-google"></i>
+        Google Sheets
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-code"></i>
+        Google Apps Script
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-database"></i>
+        SQL / BigQuery
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-chart-column"></i>
+        Looker Studio
+      </span>
+
+      <span class="skill">
+        <i class="fa-brands fa-r-project"></i>
+        R / RStudio
+      </span>
+
+      <span class="skill">
+        <i class="fa-brands fa-python"></i>
+        Python
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-chart-pie"></i>
+        Tableau Public
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-square-poll-vertical"></i>
+        SPSS
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-calculator"></i>
+        Minitab
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-chart-line"></i>
+        Data Analysis
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-table"></i>
+        Data Cleaning & Validation
+      </span>
+
+      <span class="skill">
+        <i class="fa-solid fa-chart-area"></i>
+        Dashboard & Reporting
+      </span>
+
+      <span class="skill">Power BI</span>
+      <span class="skill">Data Integration</span>
+      <span class="skill">Process Automation</span>
+      <span class="skill">KPI Reporting</span>
+      <span class="skill">Business Intelligence</span>
+      <span class="skill">Analytical Thinking</span>
+      <span class="skill">Problem-Solving</span>
+      <span class="skill">Communication</span>
+      <span class="skill">Collaboration</span>
+      <span class="skill">Attention to Detail</span>
+
     </div>
+
   </section>
+
+  <!-- CONTACT -->
 
   <section id="contact">
+
     <div class="contact-panel">
+
       <div class="eyebrow">GET IN TOUCH</div>
-      <h2 class="section-title" style="justify-content:center">Let’s Connect</h2>
+
+      <h2 class="section-title" style="justify-content:center">
+        Let’s Connect
+      </h2>
+
       <p>
-        I am open to opportunities across data analytics, business intelligence, statistical research,
-        and related fields, as well as collaborations in data analysis and reporting.
+        Open to opportunities in data analytics, business
+        intelligence, digital transformation, process automation,
+        and business performance analysis.
       </p>
+
       <div class="contact-links">
-        <!-- Update the email address and profile URLs if needed. -->
-        <a class="btn btn-primary" href="mailto:laurasafira51@gmail.com"><i class="fa-solid fa-envelope"></i> Email Me</a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-        <a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+
+        <a class="btn btn-primary"
+           href="mailto:laurasafira51@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+          Email Me
+        </a>
+
+        <a class="btn btn-outline"
+           href="https://www.linkedin.com/in/laura-amelia-syafira"
+           rel="noopener"
+           target="_blank">
+          <i class="fa-brands fa-linkedin"></i>
+          LinkedIn
+        </a>
+
+        <a class="btn btn-outline"
+           href="https://github.com/"
+           rel="noopener"
+           target="_blank">
+          <i class="fa-brands fa-github"></i>
+          GitHub
+        </a>
+
       </div>
+
     </div>
+
   </section>
 
+  <!-- FOOTER -->
+
   <footer>
-    <p>&copy; 2026 Laura Amelia Syafira. All rights reserved.</p>
+    <p>
+      © 2026 Laura Amelia Syafira. All rights reserved.
+    </p>
   </footer>
+
 </body>
 </html>
